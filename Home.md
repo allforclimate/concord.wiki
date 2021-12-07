@@ -33,9 +33,7 @@ This Whimsical board accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5E6y
 
 # Voting
 
-A **member** is a voting user ([`register()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L29) function): 
-
-`users[x].member == true`
+A **member** is a voting user.
 
 There will be 3 different types of in-Discord votes:
 
@@ -89,4 +87,4 @@ Allows token holders to tip each other in Discord.
 
 # Security
 
-Safeguards must be put in place to prevent the case where the bot owner the bot's behavior and/or changes the rules of the vote.
+Safeguards must be put in place to prevent the case where the bot owner modifies the code, including the rules of the vote. 
