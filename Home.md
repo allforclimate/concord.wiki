@@ -16,14 +16,14 @@ This Whimsical board accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5E6y
 
 ##### Submit a proposal
 
-- I submit a proposal asking for an amount labelled in MATIC
-- The other members vote (adding a `thumb up` emoji)
-- I get the money in cash (MATIC)
+- I submit a proposal asking for an amount labelled in the DAOs currency of choice
+- The other members vote by clicking the "Yay" or "Nay" buttons
+- I get the money in cash
 
 ##### Claim a task
 
 - I claim a task that I performed
-- The other members vote (adding a `thumb up` emoji)
+- The other members vote by clicking the "Yay" or "Nay" buttons
 - I get the requested amount of tokens
 
 ##### Tip someone
@@ -37,9 +37,9 @@ A **member** is a voting user.
 
 There will be 3 different types of in-Discord votes:
 
-- **Claim tokens** for a specific task (`claim()` function)
+- **Claim tokens** for a specific task (`claimTask()` function)
 - **Request ETH** from the treasury (`executeProposal()` function)
-- **Add a new member** (to be implemented in the bot)
+- **Add a new member** (`registerMember()` to be implemented in the bot)
 
 # Tokenomics
 
@@ -51,8 +51,8 @@ In the contract, all the functions restricted to `onlyOwner` are triggered by th
 
 Tokens are **minted** in these functions: 
 
-- [`register()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L37)
-- [`claim()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L47)
+- [`registerMember()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L37)
+- [`claimTask()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L47)
 - [`give()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L56)
 
 Tokens are **burnt** in this function: 
