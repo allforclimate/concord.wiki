@@ -4,27 +4,29 @@ Welcome to Concord!
 
 ![v0.1.0-user-workflow](https://ipfs.io/ipfs/QmYxog6cdcEgLEYzzsKCSCjrNdiM6SPfkjtUV6Vd2gFChf)
 
-This Whimsical board accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4](https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4).
+This Whimsical board is accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4](https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4).
 
 ## Description
 
 - I join a Discord server
 - The admins make me a member (a specific Discord role)
-- I have access to the vote channel
+- I have access to the voting channel
 - I get myself an Ethereum address (using [Torus Discord login](https://app.tor.us/) or any)
 - I declare my Ethereum address
 
 ##### Submit a proposal
 
-- I submit a proposal asking for an amount labelled in the DAOs currency of choice
+- I submit a proposal asking for an amount labeled in the DAOs currency of choice
 - The other members vote by clicking the "Yay" or "Nay" buttons
 - I get the money in cash
+*Once the proposal is passed, the proposer will receive ETH or stable tokens from the DAO Treasury. The tokens here are different from community tokens.
 
 ##### Claim a task
 
 - I claim a task that I performed
 - The other members vote by clicking the "Yay" or "Nay" buttons
 - I get the requested amount of tokens
+*The claim function will launch the minting of community tokens, the claimer will receive the requested amount of community tokens for their contributions.
 
 ##### Tip someone
 
