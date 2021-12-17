@@ -18,20 +18,20 @@ This Whimsical board is accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5
 
 - I submit a proposal asking for an amount labeled in the DAOs currency of choice
 - The other members vote by clicking the "Yay" or "Nay" buttons
-- I get the money in cash
-*Once the proposal is passed, the proposer will receive ETH or stable tokens from the DAO Treasury. The tokens here are different from community tokens.
+- I get the money in cash*
+- *Once the proposal is passed, the proposer will receive ETH or stable tokens from the DAO Treasury. The tokens here are different from community tokens.
 
 ##### Claim a task
 
 - I claim a task that I performed
 - The other members vote by clicking the "Yay" or "Nay" buttons
-- I get the requested amount of tokens
-*The claim function will launch the minting of community tokens, the claimer will receive the requested amount of community tokens for their contributions.
+- I get the requested amount of tokens*
+- *The claim function will launch the minting of community tokens, the claimer will receive the requested amount of community tokens for their contributions.
 
 ##### Tip someone
 
 - As a member, I can tip another user in Discord
-- As a non-member, I first need to topup my account
+- As a non-member, I first need to top up my account
 
 # Voting
 
@@ -45,7 +45,7 @@ There will be 3 different types of in-Discord votes:
 
 # Tokenomics
 
-Describes what's already in the [smart contract](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol). Everything is in discussion.
+Describes what's already in the [smart contract](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol). Everything is in the discussion.
 
 The contract inherits from Open Zeppelin's [ERC20.sol](https://github.com/AllForClimate/concord/blob/19ee8a80712d5c123357070f290a36f1e9095d09/contracts/Concord.sol#L4).
 
@@ -69,7 +69,7 @@ Tokens are **transferred** in these functions:
 ## Donations
 
 - Anyone can donate to DAO, meaning send ETH to the contract ([`receive()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L51) or [`give()`](https://github.com/AllForClimate/concord/blob/main/contracts/Concord.sol#L55) functions).
-- Anyone sending ETH to the contract receives the exact same amount in token.
+- Anyone sending ETH to the contract receives the exact same amount in community tokens.
 - A donor (token holder) does not automatically become a member (a voting user).
 
 ## Cashing out
@@ -84,7 +84,7 @@ The `shutDown()` function is not implemented yet, but it will probably call the 
 
 Allows token holders to tip each other in Discord. 
 
-- When a user top up his account, the bot transfers the requested amount of token from the user wallet to the contract and increases the user's _in-contract_ balance.
+- When a user tops up his account, the bot transfers the requested amount of token from the user wallet to the contract and increases the user's _in-contract_ balance.
 - Any user can withdraw the amount of token when he wants. The tokens are transferred from the contract to his wallet, and his _in-contract_ balance decreases.
 
 # Security
