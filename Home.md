@@ -19,7 +19,7 @@ This Whimsical board is accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5
 - I submit a proposal asking for an amount labeled in the DAOs currency of choice
 - The other members vote by clicking the "Yay" or "Nay" buttons
 - I get the money in cash*
-- *Once the proposal is passed, the proposer will receive ETH or stable tokens from the DAO Treasury. The tokens here are different from community tokens.
+- *Once the proposal is passed, the proposer will receive ETH or stable tokens (DAI etc.) from the DAO Treasury. The tokens here are different from community tokens.
 
 ##### Claim a task
 
