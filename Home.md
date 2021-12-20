@@ -2,7 +2,7 @@ Welcome to Concord!
 
 # User workflow for v0.1.1
 
-![v0.1.0-user-workflow](https://ipfs.io/ipfs/QmYxog6cdcEgLEYzzsKCSCjrNdiM6SPfkjtUV6Vd2gFChf)
+![Workflow V0.1.1](https://gateway.pinata.cloud/ipfs/QmRh8eC6ntekW1yvEYRRAnfoqUyWxv6eg7xWtAzACVacbB)
 
 This Whimsical board is accessible at [https://whimsical.com/concord-WNUDrpLppwKAVTbK4YKHSt](https://whimsical.com/concord-WNUDrpLppwKAVTbK4YKHSt).
 
