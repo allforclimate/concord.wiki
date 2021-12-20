@@ -4,7 +4,7 @@ Welcome to Concord!
 
 ![v0.1.0-user-workflow](https://ipfs.io/ipfs/QmYxog6cdcEgLEYzzsKCSCjrNdiM6SPfkjtUV6Vd2gFChf)
 
-This Whimsical board is accessible at [https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4](https://whimsical.com/main-h1ifYnZxGyWdQ5E6y92R4).
+This Whimsical board is accessible at [https://whimsical.com/concord-WNUDrpLppwKAVTbK4YKHSt](https://whimsical.com/concord-WNUDrpLppwKAVTbK4YKHSt).
 
 ## Description
 
